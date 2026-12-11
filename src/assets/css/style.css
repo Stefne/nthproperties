@@ -441,7 +441,7 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--bronze)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
 /* ==== Photo focal points (adjust when photos change) ==== */
-.hc-main img{object-position:30% 50%}
+.hc-main img{object-position:50% 62%}
 .c-main img{object-position:38% 50%}
 .cta-bg img{object-position:50% 62%}
 .area-tile .area-bg img{object-position:50% 55%}
