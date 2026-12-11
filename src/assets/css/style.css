@@ -446,3 +446,11 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--bronze)}
 .cta-bg img{object-position:50% 62%}
 .area-tile .area-bg img{object-position:50% 55%}
 .feature-band .fb-bg img{object-position:30% 50%}
+/* Headshot focal points */
+.member-photo img[alt^="Zach"]{object-position:62% 18%}
+.member-photo img[alt^="Stefne"]{object-position:50% 30%}
+.agent-photo img[alt^="Zach"]{object-position:68% 14%;transform:scale(1.9);transform-origin:68% 14%}
+.agent-photo img[alt^="Stefne"]{object-position:50% 20%;transform:scale(1.7);transform-origin:50% 22%}
+.member-photo picture,.agent-photo picture{display:block;width:100%;height:100%}
+.member:nth-child(even){grid-template-columns:1fr minmax(260px,440px)}
+@media (max-width:720px){.member:nth-child(even){grid-template-columns:1fr}}
