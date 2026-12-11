@@ -61,7 +61,7 @@ bodyClass: home
 
 <section class="section">
   <div class="wrap">
-    <div class="section-head"><div><p class="kicker">Now presenting</p><h2>On the market <em>now.</em></h2></div><div class="carousel-nav"><button type="button" data-scroll="-1" aria-label="Previous">{{ arrow() }}</button><button type="button" data-scroll="1" aria-label="Next">{{ arrow() }}</button></div></div>
+    <div class="section-head"><div><p class="kicker">Now presenting</p><h2>On the market <em>now.</em></h2></div>{% if active.length %}<div class="carousel-nav"><button type="button" data-scroll="-1" aria-label="Previous">{{ arrow() }}</button><button type="button" data-scroll="1" aria-label="Next">{{ arrow() }}</button></div>{% endif %}</div>
     {% if active.length %}
     <div class="carousel" data-carousel>{% for item in active %}{% include "card.njk" %}{% endfor %}</div>
     {% else %}
@@ -81,10 +81,9 @@ bodyClass: home
   </div></div>
 </section>
 
-<section class="section">
+{% if sales.length %}<section class="section">
   <div class="wrap">
     <div class="section-head"><div><p class="kicker">Track record</p><h2>Every kind of home, <em>recently sold.</em></h2></div><a class="link-arrow" href="/sold/">Full sales history {{ arrow() }}</a></div>
-    {% if sales.length %}
     <div class="stat-bar">
       <div><strong>{{ stats.volume }}</strong><span>In closed sales</span></div>
       <div><strong>{{ stats.count }}</strong><span>Homes sold</span></div>
@@ -92,9 +91,8 @@ bodyClass: home
       <div><strong>{{ stats.cities }}</strong><span>Cities served</span></div>
     </div>
     <div class="map-wrap framed-soft"><div class="map" data-map='{{ sales | jsonify }}'></div><div class="map-legend"><span class="dot"></span> Closed sale</div></div>
-    {% endif %}
-  </div>
-</section>
+      </div>
+</section>{% endif %}
 
 <section class="section paper">
   <div class="wrap">
